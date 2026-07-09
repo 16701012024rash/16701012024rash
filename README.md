@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm Rashmi Yadav 👋
 
-<!--
-**16701012024rash/16701012024rash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Developer who likes building things that actually work, not just things that look good in a demo.
 
-Here are some ideas to get you started:
+## What I do
+I build ML-driven systems and full-stack apps — from model to interface, not just notebooks that never ship. Right now I'm focused on turning real-world problems into working, deployed solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+`Python` · `TensorFlow` · `PyTorch` · `Full-Stack Development` · `Data Analysis`
+
+## Projects I'm proud of
+- **RiverGuardAI** — an AI-driven system built to [tackle X problem — fill in the real one-liner here]. This is the project that best shows how I think about ML in practice, not just theory.
+- **FullStack_Project** — a complete end-to-end app where I handled both the backend logic and the interface, not just one half of the stack.
+
+## Currently
+Learning a new ML skill/course to sharpen how I build and deploy models — always trying to close the gap between "works in a notebook" and "works in production."
+
+## Let's talk
+Open to full-time AI/ML roles. If you're hiring or just want to talk shop:
+📫 [your email]
+🔗 [LinkedIn / portfolio link]
