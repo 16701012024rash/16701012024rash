@@ -25,9 +25,11 @@ I build ML-driven systems and full-stack apps — from model to interface, not j
 
 ### 🌟 Projects I'm proud of
 
+### 🌟 Projects I'm proud of
+
 **[RiverGuardAI](https://github.com/16701012024rash/RiverGuardAI)** — an AI & IoT based smart river garbage monitoring system. Uses IR-vision cameras and motion sensors to detect illegal dumping in real time, alerts offenders instantly, captures photo evidence, and notifies authorities — all solar-powered for scalable, low-cost deployment.
 
-**[FullStack_Project](https://github.com/16701012024rash/FullStack_Project)** — a complete end-to-end app where I handled both backend logic and interface, not just one half of the stack.
+**[Bolometer](https://github.com/16701012024rash/Bolometer)** — a thermal imaging AI pipeline that processes raw thermal sensor data through 4 stages to automatically detect and identify objects, working in total darkness, fog, rain, and smoke. Built for real-world use cases like border surveillance, firefighting search-and-rescue, airport fever screening, wildlife monitoring, and industrial inspection.
 
 ### 📊 GitHub stats
 
